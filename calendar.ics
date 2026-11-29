@@ -641,18 +641,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Como - Juventus
 DTSTART;TZID=Europe/Rome:20261129T204500
 DTEND;TZID=Europe/Rome:20261129T224500
-DTSTAMP:20261129T183942Z
+DTSTAMP:20261129T203137Z
 UID:d05821f8f6e164e198b1ef80@juventus-calendar
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 29/
  11/2026 20:45\nTurno: Regular Season · Giornata 13\nStadio: Stadio Giusep
  pe Sinigaglia\nDove vederla in Italia: DAZN\nFonte orario: Juventus\nClass
- ifica Serie A provvisoria — giornata in corso:\n  5. Como — 26 pt\n  6
- . Frosinone — 23 pt\n▶ 7. Juventus — 21 pt — 12 PG — DR +7\n  8.
+ ifica Serie A provvisoria — giornata in corso:\n  5. Como — 27 pt\n  6
+ . Frosinone — 23 pt\n▶ 7. Juventus — 22 pt — 13 PG — DR +7\n  8.
   Napoli — 19 pt\n  9. Bologna — 19 pt\nClassifica aggiornata: 29/11/20
- 26 19:39\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261129T183942Z
+ 26 21:31\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261129T203137Z
 LOCATION:Stadio Giuseppe Sinigaglia
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
@@ -688,18 +688,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Juventus - Udinese
 DTSTART;TZID=Europe/Rome:20261206T180000
 DTEND;TZID=Europe/Rome:20261206T200000
-DTSTAMP:20261129T183942Z
+DTSTAMP:20261129T203137Z
 UID:1eb5eb718b1ba7bf18e0488e@juventus-calendar
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 06/12/20
  26 18:00\nTurno: Regular Season · Giornata 14\nStadio: Allianz Stadium\nD
  ove vederla in Italia: DAZN\nFonte orario: Juventus\nClassifica Serie A pr
- ovvisoria — giornata in corso:\n  5. Como — 26 pt\n  6. Frosinone — 
- 23 pt\n▶ 7. Juventus — 21 pt — 12 PG — DR +7\n  8. Napoli — 19 p
- t\n  9. Bologna — 19 pt\nClassifica aggiornata: 29/11/2026 19:39\nFonte 
+ ovvisoria — giornata in corso:\n  5. Como — 27 pt\n  6. Frosinone — 
+ 23 pt\n▶ 7. Juventus — 22 pt — 13 PG — DR +7\n  8. Napoli — 19 p
+ t\n  9. Bologna — 19 pt\nClassifica aggiornata: 29/11/2026 21:31\nFonte 
  classifica: Lega Serie A
-LAST-MODIFIED:20261129T183942Z
+LAST-MODIFIED:20261129T203137Z
 LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/

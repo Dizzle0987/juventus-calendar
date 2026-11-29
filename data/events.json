@@ -2016,16 +2016,16 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Como",
-      "last_modified": "2026-11-29T18:39:42Z",
+      "last_modified": "2026-11-29T20:31:37Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 13",
-      "sequence": 14,
+      "sequence": 15,
       "serie_a_standing": {
         "context": [
           {
-            "played": 12,
-            "points": 26,
+            "played": 13,
+            "points": 27,
             "position": 5,
             "team": "Como"
           },
@@ -2036,8 +2036,8 @@
             "team": "Frosinone"
           },
           {
-            "played": 12,
-            "points": 21,
+            "played": 13,
+            "points": 22,
             "position": 7,
             "team": "Juventus"
           },
@@ -2054,17 +2054,17 @@
             "team": "Bologna"
           }
         ],
-        "draws": 3,
+        "draws": 4,
         "goal_difference": 7,
         "losses": 3,
         "pending_recoveries": [],
-        "played": 12,
-        "points": 21,
+        "played": 13,
+        "points": 22,
         "position": 7,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-29T18:39:42Z",
+        "updated_at": "2026-11-29T20:31:37Z",
         "wins": 6
       },
       "source": "Juventus",
@@ -2110,16 +2110,16 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-11-29T18:39:42Z",
+      "last_modified": "2026-11-29T20:31:37Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 14",
-      "sequence": 11,
+      "sequence": 12,
       "serie_a_standing": {
         "context": [
           {
-            "played": 12,
-            "points": 26,
+            "played": 13,
+            "points": 27,
             "position": 5,
             "team": "Como"
           },
@@ -2130,8 +2130,8 @@
             "team": "Frosinone"
           },
           {
-            "played": 12,
-            "points": 21,
+            "played": 13,
+            "points": 22,
             "position": 7,
             "team": "Juventus"
           },
@@ -2148,17 +2148,17 @@
             "team": "Bologna"
           }
         ],
-        "draws": 3,
+        "draws": 4,
         "goal_difference": 7,
         "losses": 3,
         "pending_recoveries": [],
-        "played": 12,
-        "points": 21,
+        "played": 13,
+        "points": 22,
         "position": 7,
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-29T18:39:42Z",
+        "updated_at": "2026-11-29T20:31:37Z",
         "wins": 6
       },
       "source": "Juventus",
@@ -3155,13 +3155,13 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-11-29T18:39:42Z",
+  "last_changed": "2026-11-29T20:31:37Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
       {
-        "played": 12,
-        "points": 26,
+        "played": 13,
+        "points": 27,
         "position": 5,
         "team": "Como"
       },
@@ -3172,8 +3172,8 @@
         "team": "Frosinone"
       },
       {
-        "played": 12,
-        "points": 21,
+        "played": 13,
+        "points": 22,
         "position": 7,
         "team": "Juventus"
       },
@@ -3190,17 +3190,17 @@
         "team": "Bologna"
       }
     ],
-    "draws": 3,
+    "draws": 4,
     "goal_difference": 7,
     "losses": 3,
     "pending_recoveries": [],
-    "played": 12,
-    "points": 21,
+    "played": 13,
+    "points": 22,
     "position": 7,
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-11-29T18:39:42Z",
+    "updated_at": "2026-11-29T20:31:37Z",
     "wins": 6
   },
   "source_errors": [
