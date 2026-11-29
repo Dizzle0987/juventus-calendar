@@ -2016,11 +2016,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Como",
-      "last_modified": "2026-11-28T18:11:37Z",
+      "last_modified": "2026-11-29T18:39:42Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 13",
-      "sequence": 13,
+      "sequence": 14,
       "serie_a_standing": {
         "context": [
           {
@@ -2045,13 +2045,13 @@
             "played": 13,
             "points": 19,
             "position": 8,
-            "team": "Bologna"
+            "team": "Napoli"
           },
           {
-            "played": 12,
-            "points": 18,
+            "played": 13,
+            "points": 19,
             "position": 9,
-            "team": "Napoli"
+            "team": "Bologna"
           }
         ],
         "draws": 3,
@@ -2064,7 +2064,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-28T18:11:37Z",
+        "updated_at": "2026-11-29T18:39:42Z",
         "wins": 6
       },
       "source": "Juventus",
@@ -2110,11 +2110,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-11-29T03:11:25Z",
+      "last_modified": "2026-11-29T18:39:42Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 14",
-      "sequence": 10,
+      "sequence": 11,
       "serie_a_standing": {
         "context": [
           {
@@ -2139,13 +2139,13 @@
             "played": 13,
             "points": 19,
             "position": 8,
-            "team": "Bologna"
+            "team": "Napoli"
           },
           {
-            "played": 12,
-            "points": 18,
+            "played": 13,
+            "points": 19,
             "position": 9,
-            "team": "Napoli"
+            "team": "Bologna"
           }
         ],
         "draws": 3,
@@ -2158,7 +2158,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-11-28T18:11:37Z",
+        "updated_at": "2026-11-29T18:39:42Z",
         "wins": 6
       },
       "source": "Juventus",
@@ -3155,7 +3155,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-11-29T03:11:25Z",
+  "last_changed": "2026-11-29T18:39:42Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -3181,13 +3181,13 @@
         "played": 13,
         "points": 19,
         "position": 8,
-        "team": "Bologna"
+        "team": "Napoli"
       },
       {
-        "played": 12,
-        "points": 18,
+        "played": 13,
+        "points": 19,
         "position": 9,
-        "team": "Napoli"
+        "team": "Bologna"
       }
     ],
     "draws": 3,
@@ -3200,7 +3200,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-11-28T18:11:37Z",
+    "updated_at": "2026-11-29T18:39:42Z",
     "wins": 6
   },
   "source_errors": [
