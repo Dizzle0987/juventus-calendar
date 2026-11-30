@@ -25,7 +25,7 @@ Il progetto non usa SofaScore.
 5. Gazzetta dello Sport è il fallback editoriale per un orario esplicito.
 6. Gli eventi manuali hanno precedenza finale.
 
-Un palinsesto TV può soltanto arricchire una partita già scoperta: non crea incontri. Per l'orario vale la priorità broadcaster italiano → fonte editoriale → Juventus → API sportiva. Nessun dato viene inventato; se l'orario non è confermato, l'evento è giornaliero.
+Un palinsesto TV può soltanto arricchire una partita già scoperta: non crea incontri. Per data e ora delle partite di Serie A prevale il calendario ufficiale della Lega quando pubblica un calcio d'inizio confermato. In sua assenza restano valide le fonti di riserva, con la priorità broadcaster italiano → fonte editoriale → Juventus → API sportiva. Per le informazioni TV l'ordine resta DAZN → NOW → Sky Sport. Se l'orario non è confermato, l'evento è giornaliero.
 
 ## Integrità degli aggiornamenti
 

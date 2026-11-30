@@ -645,6 +645,39 @@ def test_dazn_sky_now_use_the_same_priority_order_as_milan_calendar():
     assert merged["broadcast_source_url"] == "https://dazn.example"
 
 
+def test_official_serie_a_reschedule_overrides_now_and_preserves_uid():
+    from juventus_calendar.generator import parse_lega_fixture_times, _canonical_event
+
+    kickoff = {
+        "home": {"shortName": "Juventus"},
+        "away": {"shortName": "Venezia"},
+        "status": "FINISHED",
+        "isUnknownKickOffTime": False,
+        "matchDateUtc": "2026-11-22T11:30:00Z",
+    }
+    official, = parse_lega_fixture_times({
+        "matches": [kickoff, {**kickoff, "isUnknownKickOffTime": True}],
+    })
+    old_start = "2026-11-23T20:45:00+01:00"
+    club = base_event(away_team="Venezia", competition="Serie A", start=old_start)
+    uid = "4ffe78d9e41e9ee8168ef052@juventus-calendar"
+    previous = {**club, "uid": uid, "sequence": 5}
+    now = {
+        **official, "start": old_start, "source": "NOW",
+        "source_url": "https://now.example", "_time_priority": 50,
+        "broadcast_it": "Sky Sport e NOW", "broadcast_source_url": "https://now.example",
+    }
+    merged, = merge_remote_events([club, now, official])
+    event = _canonical_event(merged, [previous], "2026-11-30T10:00:00Z")
+
+    assert event["uid"] == uid
+    assert event["sequence"] == 6
+    assert event["start"] == "2026-11-22T12:30:00+01:00"
+    assert event["time_source"] == "Lega Serie A"
+    assert event["broadcast_source_url"] == "https://now.example"
+    assert b"DTSTART;TZID=Europe/Rome:20261122T123000" in build_ical([event])
+
+
 def test_deduplication_and_juventus_equivalent_names():
     official = base_event()
     espn = base_event(

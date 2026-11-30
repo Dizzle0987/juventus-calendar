@@ -45,6 +45,8 @@ ESPN_SERIE_A_SCOREBOARD_URL = (
     "?dates={start_date}-{end_date}&limit=1000"
 )
 LEGA_STANDINGS_PAGE_URL = "https://www.legaseriea.it/serie-a/classifica"
+LEGA_FIXTURES_PAGE_URL = "https://www.legaseriea.it/team/juventus/schedule"
+LEGA_TIME_SOURCE = "Lega Serie A"
 LEGA_SDP_BASE_URL = "https://api-sdp.legaseriea.it/v1/serie-a/football"
 LEGA_SERIE_A_COMPETITION_ID = (
     "serie-a::Football_Competition::ec93b94f74294dc98ab5bcfd67fc0d88"
@@ -128,6 +130,7 @@ ESPN_COMPETITIONS = {
 # entries enrich a fixture already found through Juventus/ESPN/TheSportsDB.
 # Keep these values aligned with Milan Calendar: the higher value wins.
 TIME_SOURCE_PRIORITY = {
+    LEGA_TIME_SOURCE: 100,
     "Juventus": 10,
     "Gazzetta dello Sport": 20,
     "Sky Sport": 40,
@@ -953,6 +956,37 @@ def parse_schedule_html(
     return found
 
 
+def parse_lega_fixture_times(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    overlays = []
+    for match in payload.get("matches") or []:
+        home, away = match.get("home") or {}, match.get("away") or {}
+        if not any(_is_juventus_standings_team(team) for team in (home, away)):
+            continue
+        teams = [str(team.get("shortName") or "").strip() for team in (home, away)]
+        if not all(teams) or any(_is_excluded_squad(team) for team in teams):
+            continue
+        status = match.get("status")
+        if status not in {"UPCOMING", "LIVE", "FINISHED"} or match.get("isUnknownKickOffTime") is not False:
+            continue
+        try:
+            kickoff = datetime.fromisoformat(str(match.get("matchDateUtc") or ""))
+        except ValueError:
+            continue
+        if kickoff.tzinfo is None:
+            continue
+        overlays.append({
+            "home_team": teams[0],
+            "away_team": teams[1],
+            "competition": "Serie A",
+            "start": kickoff.astimezone(ROME).isoformat(),
+            "source": LEGA_TIME_SOURCE,
+            "source_url": LEGA_FIXTURES_PAGE_URL,
+            "_time_overlay": True,
+            "_time_priority": TIME_SOURCE_PRIORITY[LEGA_TIME_SOURCE],
+        })
+    return overlays
+
+
 def fetch_remote_events(session: requests.Session, today: date) -> FetchResult:
     events: list[dict[str, Any]] = []
     calendar_events: list[dict[str, Any]] = []
@@ -1032,6 +1066,7 @@ def fetch_remote_events(session: requests.Session, today: date) -> FetchResult:
 
     # Questo feed JSON pubblico alimenta la pagina ufficiale della classifica.
     # Quando è disponibile prevale su ESPN, che resta il fallback.
+    season_id = None
     try:
         seasons_url = (
             f"{LEGA_SDP_BASE_URL}/competitions/"
@@ -1050,9 +1085,10 @@ def fetch_remote_events(session: requests.Session, today: date) -> FetchResult:
         )
         if not season or not season.get("seasonId"):
             raise ValueError(f"stagione ufficiale {season_name} non trovata")
+        season_id = quote(str(season["seasonId"]), safe="")
         official_standings_url = (
             f"{LEGA_SDP_BASE_URL}/seasons/"
-            f"{quote(str(season['seasonId']), safe='')}/standings/overall?locale=it-IT"
+            f"{season_id}/standings/overall?locale=it-IT"
         )
         response = session.get(official_standings_url, timeout=20)
         response.raise_for_status()
@@ -1064,6 +1100,21 @@ def fetch_remote_events(session: requests.Session, today: date) -> FetchResult:
     except (requests.RequestException, ValueError, json.JSONDecodeError) as exc:
         errors.append(f"Lega Serie A classifica: {exc}")
         LOGGER.info("Classifica ufficiale Lega Serie A non disponibile: %s", exc)
+
+    if season_id:
+        try:
+            response = session.get(
+                f"{LEGA_SDP_BASE_URL}/seasons/{season_id}/matches?locale=it-IT",
+                timeout=20,
+            )
+            response.raise_for_status()
+            fixtures = parse_lega_fixture_times(response.json())
+            if not fixtures:
+                raise ValueError("nessun calcio d'inizio Juventus confermato")
+            events.extend(fixtures)
+            successful.append("Lega Serie A orari")
+        except (requests.RequestException, ValueError) as exc:
+            errors.append(f"Lega Serie A orari: {exc}")
 
     if serie_a_standing and serie_a_standing.get("provisional") is True:
         scoreboard_url = ESPN_SERIE_A_SCOREBOARD_URL.format(
@@ -1293,7 +1344,16 @@ def merge_remote_events(events: Iterable[dict[str, Any]]) -> list[dict[str, Any]
                 if not existing.get(key) and value:
                     existing[key] = value
     for overlay in sorted(overlays, key=lambda x: int(x.get("_time_priority") or 0)):
-        existing = next((x for x in merged if _same_fixture(x, overlay, unordered=True)), None)
+        official_time = overlay.get("source") == LEGA_TIME_SOURCE
+        if official_time:
+            matches = [
+                event for event in merged
+                if _season_for(event) == _season_for(overlay)
+                and _same_long_range_fixture(event, overlay)
+            ]
+            existing = matches[0] if len(matches) == 1 else None
+        else:
+            existing = next((x for x in merged if _same_fixture(x, overlay, unordered=True)), None)
         if existing is None:
             continue
         previous_start = str(existing.get("start") or "")
@@ -1322,7 +1382,7 @@ def merge_remote_events(events: Iterable[dict[str, Any]]) -> list[dict[str, Any]
             ),
             None,
         )
-        if conflicting_fixture is not None and not same_instant:
+        if conflicting_fixture is not None and not same_instant and not official_time:
             conflict = {
                 "source": str(overlay.get("source") or ""),
                 "source_url": str(overlay.get("source_url") or ""),
