@@ -2090,16 +2090,16 @@
       "competition": "Coppa Italia",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-09-25T17:12:02Z",
+      "last_modified": "2026-12-04T07:56:29Z",
       "location": "Italy",
       "neutral": false,
       "round": "8th Finals",
-      "sequence": 2,
+      "sequence": 3,
       "source": "Juventus",
       "source_id": "1jsmzg3599v3rizc9ipr2ihas",
       "source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
       "start": "2026-12-03T21:00:00+01:00",
-      "status": "scheduled",
+      "status": "finished",
       "time_source": "Juventus",
       "time_source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
       "title": "Juventus - Sassuolo",
@@ -3158,7 +3158,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-01T02:04:58Z",
+  "last_changed": "2026-12-04T07:56:29Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
