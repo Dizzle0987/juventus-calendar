@@ -2021,16 +2021,16 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Como",
-      "last_modified": "2026-12-04T20:51:39Z",
+      "last_modified": "2026-12-05T18:44:44Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 13",
-      "sequence": 19,
+      "sequence": 20,
       "serie_a_standing": {
         "context": [
           {
-            "played": 13,
-            "points": 23,
+            "played": 14,
+            "points": 26,
             "position": 6,
             "team": "Frosinone"
           },
@@ -2069,7 +2069,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-04T20:51:39Z",
+        "updated_at": "2026-12-05T18:44:44Z",
         "wins": 6
       },
       "source": "Juventus",
@@ -2115,16 +2115,16 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-12-04T20:51:39Z",
+      "last_modified": "2026-12-05T18:44:44Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 14",
-      "sequence": 16,
+      "sequence": 17,
       "serie_a_standing": {
         "context": [
           {
-            "played": 13,
-            "points": 23,
+            "played": 14,
+            "points": 26,
             "position": 6,
             "team": "Frosinone"
           },
@@ -2163,7 +2163,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-04T20:51:39Z",
+        "updated_at": "2026-12-05T18:44:44Z",
         "wins": 6
       },
       "source": "Juventus",
@@ -3160,13 +3160,13 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-04T20:51:39Z",
+  "last_changed": "2026-12-05T18:44:44Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
       {
-        "played": 13,
-        "points": 23,
+        "played": 14,
+        "points": 26,
         "position": 6,
         "team": "Frosinone"
       },
@@ -3205,7 +3205,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-04T20:51:39Z",
+    "updated_at": "2026-12-05T18:44:44Z",
     "wins": 6
   },
   "source_errors": [
