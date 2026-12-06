@@ -684,9 +684,9 @@ BEGIN:VEVENT
 SUMMARY:⚽ Juventus - Udinese
 DTSTART;TZID=Europe/Rome:20261206T180000
 DTEND;TZID=Europe/Rome:20261206T200000
-DTSTAMP:20261206T184131Z
+DTSTAMP:20261206T203147Z
 UID:1eb5eb718b1ba7bf18e0488e@juventus-calendar
-SEQUENCE:19
+SEQUENCE:20
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 06/12/20
  26 18:00\nTurno: Regular Season · Giornata 14\nStadio: Allianz Stadium\nD
@@ -695,7 +695,7 @@ DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 06/12/20
  — 24 pt\n▶ 7. Juventus — 24 pt — 14 PG — DR +8\n  8. Bologna —
   22 pt\n  9. Napoli — 19 pt\nClassifica aggiornata: 06/12/2026 19:41\nFo
  nte classifica: Lega Serie A
-LAST-MODIFIED:20261206T184131Z
+LAST-MODIFIED:20261206T203147Z
 LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
