@@ -2069,11 +2069,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-12-06T20:31:47Z",
+      "last_modified": "2026-12-08T02:00:15Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 14",
-      "sequence": 20,
+      "sequence": 21,
       "serie_a_standing": {
         "context": [
           {
@@ -2110,14 +2110,13 @@
         "draws": 3,
         "goal_difference": 8,
         "losses": 4,
-        "pending_recoveries": [],
         "played": 14,
         "points": 24,
         "position": 7,
-        "provisional": true,
+        "provisional": false,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-06T18:41:31Z",
+        "updated_at": "2026-12-08T02:00:15Z",
         "wins": 7
       },
       "source": "Juventus",
@@ -2497,11 +2496,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-12-06T18:41:31Z",
+      "last_modified": "2026-12-08T02:00:15Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 15",
-      "sequence": 12,
+      "sequence": 13,
       "serie_a_standing": {
         "context": [
           {
@@ -2538,14 +2537,13 @@
         "draws": 3,
         "goal_difference": 8,
         "losses": 4,
-        "pending_recoveries": [],
         "played": 14,
         "points": 24,
         "position": 7,
-        "provisional": true,
+        "provisional": false,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-06T18:41:31Z",
+        "updated_at": "2026-12-08T02:00:15Z",
         "wins": 7
       },
       "source": "Juventus",
@@ -3160,7 +3158,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-06T20:31:47Z",
+  "last_changed": "2026-12-08T02:00:15Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -3198,18 +3196,16 @@
     "draws": 3,
     "goal_difference": 8,
     "losses": 4,
-    "pending_recoveries": [],
     "played": 14,
     "points": 24,
     "position": 7,
-    "provisional": true,
+    "provisional": false,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-06T18:41:31Z",
+    "updated_at": "2026-12-08T02:00:15Z",
     "wins": 7
   },
   "source_errors": [
-    "ESPN recuperi Serie A: 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20260801-20270630&limit=1000",
     "Gazzetta dello Sport: 404 Client Error: Not Found for url: https://www.gazzetta.it/Calcio/Serie-A/Juventus/",
     "DAZN: 403 Client Error: Forbidden for url: https://www.dazn.com/it-IT/schedule",
     "Mediaset Infinity: 404 Client Error: Not Found for url: https://mediasetinfinity.mediaset.it/calcio-e-sport/",
