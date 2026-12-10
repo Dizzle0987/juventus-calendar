@@ -1,5 +1,5 @@
 {
-  "event_count": 59,
+  "event_count": 60,
   "events": [
     {
       "all_day": false,
@@ -2438,7 +2438,7 @@
       "free_italian_broadcasts": [],
       "home_away": "Trasferta",
       "home_team": "Hapoel Be'er Sheva",
-      "last_modified": "2026-11-27T00:29:37Z",
+      "last_modified": "2026-12-10T22:45:13Z",
       "location": "Europe",
       "neutral": false,
       "opponent_country": "Israele",
@@ -2476,17 +2476,41 @@
         "web_stream_free": "unknown"
       },
       "round": "League Stage · Giornata 6",
-      "sequence": 3,
+      "sequence": 4,
       "source": "Juventus",
       "source_id": "efygv5il9h6kc8m6fmpxhuqdw",
       "source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
       "start": "2026-12-10T18:45:00+01:00",
-      "status": "scheduled",
+      "status": "finished",
       "time_source": "Juventus",
       "time_source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
       "title": "Hapoel Be'er Sheva - Juventus",
       "uid": "c2fd6f37b98bad6a00b3916d@juventus-calendar",
       "venue": "Arena Giulești"
+    },
+    {
+      "all_day": false,
+      "away_team": "Juventus",
+      "broadcast_it": "Sky Sport e NOW",
+      "broadcast_source_url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky",
+      "competition": "UEFA Europa League",
+      "home_away": "Trasferta",
+      "home_team": "Hapoel Be'er",
+      "last_modified": "2026-12-10T22:45:13Z",
+      "location": "Bucuresti",
+      "neutral": false,
+      "round": "",
+      "sequence": 0,
+      "source": "ESPN",
+      "source_id": "401915499",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915499/juventus-hapoel-beer",
+      "start": "2026-12-10T18:45:00+01:00",
+      "status": "scheduled",
+      "time_source": "ESPN",
+      "time_source_url": "https://www.espn.com/soccer/match/_/gameId/401915499/juventus-hapoel-beer",
+      "title": "Hapoel Be'er - Juventus",
+      "uid": "702f609443e285d4222587d1@juventus-calendar",
+      "venue": "Giulesti Stadium"
     },
     {
       "all_day": false,
@@ -3158,7 +3182,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-08T02:00:15Z",
+  "last_changed": "2026-12-10T22:45:13Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
