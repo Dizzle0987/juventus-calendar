@@ -2069,11 +2069,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-12-13T01:57:31Z",
+      "last_modified": "2026-12-13T21:38:14Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 14",
-      "sequence": 23,
+      "sequence": 24,
       "serie_a_standing": {
         "context": [
           {
@@ -2101,8 +2101,8 @@
             "team": "Bologna"
           },
           {
-            "played": 14,
-            "points": 19,
+            "played": 15,
+            "points": 20,
             "position": 9,
             "team": "Napoli"
           }
@@ -2117,7 +2117,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-13T01:57:31Z",
+        "updated_at": "2026-12-13T21:38:14Z",
         "wins": 7
       },
       "source": "Juventus",
@@ -2445,11 +2445,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-12-13T01:57:31Z",
+      "last_modified": "2026-12-13T21:38:14Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 15",
-      "sequence": 15,
+      "sequence": 16,
       "serie_a_standing": {
         "context": [
           {
@@ -2477,8 +2477,8 @@
             "team": "Bologna"
           },
           {
-            "played": 14,
-            "points": 19,
+            "played": 15,
+            "points": 20,
             "position": 9,
             "team": "Napoli"
           }
@@ -2493,7 +2493,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-13T01:57:31Z",
+        "updated_at": "2026-12-13T21:38:14Z",
         "wins": 7
       },
       "source": "Juventus",
@@ -3119,7 +3119,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-13T01:57:31Z",
+  "last_changed": "2026-12-13T21:38:14Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -3148,8 +3148,8 @@
         "team": "Bologna"
       },
       {
-        "played": 14,
-        "points": 19,
+        "played": 15,
+        "points": 20,
         "position": 9,
         "team": "Napoli"
       }
@@ -3164,7 +3164,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-13T01:57:31Z",
+    "updated_at": "2026-12-13T21:38:14Z",
     "wins": 7
   },
   "source_errors": [
