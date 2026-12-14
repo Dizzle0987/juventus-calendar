@@ -684,18 +684,14 @@ BEGIN:VEVENT
 SUMMARY:⚽ Juventus - Udinese
 DTSTART;TZID=Europe/Rome:20261206T180000
 DTEND;TZID=Europe/Rome:20261206T200000
-DTSTAMP:20261213T213814Z
+DTSTAMP:20261214T014803Z
 UID:1eb5eb718b1ba7bf18e0488e@juventus-calendar
-SEQUENCE:24
+SEQUENCE:25
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 06/12/20
  26 18:00\nTurno: Regular Season · Giornata 14\nStadio: Allianz Stadium\nD
- ove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClassifica Serie 
- A provvisoria — giornata in corso:\n  5. Como — 32 pt\n  6. Frosinone 
- — 27 pt\n▶ 7. Juventus — 24 pt — 14 PG — DR +8\n  8. Bologna —
-  22 pt\n  9. Napoli — 20 pt\nClassifica aggiornata: 13/12/2026 22:38\nFo
- nte classifica: Lega Serie A
-LAST-MODIFIED:20261213T213814Z
+ ove vederla in Italia: DAZN\nFonte orario: Lega Serie A
+LAST-MODIFIED:20261214T014803Z
 LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
@@ -781,14 +777,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Roma - Juventus
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
-DTSTAMP:20261130T080503Z
+DTSTAMP:20261214T014803Z
 UID:d1615e69f9aa02967f319649@juventus-calendar
-SEQUENCE:10
+SEQUENCE:11
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 19/
  12/2026 20:45\nTurno: Regular Season · Giornata 16\nStadio: Stadio Olimpi
- co\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A
-LAST-MODIFIED:20261130T080503Z
+ co\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClassifica S
+ erie A provvisoria — giornata in corso:\n  5. Como — 32 pt\n  6. Frosi
+ none — 27 pt\n▶ 7. Juventus — 24 pt — 14 PG — DR +8\n  8. Bologn
+ a — 22 pt\n  9. Napoli — 20 pt\nClassifica aggiornata: 13/12/2026 22:3
+ 8\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261214T014803Z
 LOCATION:Stadio Olimpico
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
