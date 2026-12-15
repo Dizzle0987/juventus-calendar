@@ -752,18 +752,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Juventus - Monza
 DTSTART;TZID=Europe/Rome:20261214T204500
 DTEND;TZID=Europe/Rome:20261214T224500
-DTSTAMP:20261213T213814Z
+DTSTAMP:20261215T123349Z
 UID:842b206d9c8338422e67e2d5@juventus-calendar
-SEQUENCE:16
+SEQUENCE:17
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 14/12/20
  26 20:45\nTurno: Regular Season · Giornata 15\nStadio: Allianz Stadium\nD
  ove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClassifica Serie 
- A provvisoria — giornata in corso:\n  5. Como — 32 pt\n  6. Frosinone 
- — 27 pt\n▶ 7. Juventus — 24 pt — 14 PG — DR +8\n  8. Bologna —
-  22 pt\n  9. Napoli — 20 pt\nClassifica aggiornata: 13/12/2026 22:38\nFo
- nte classifica: Lega Serie A
-LAST-MODIFIED:20261213T213814Z
+ A aggiornata — giornata completata:\n  5. Como — 32 pt\n  6. Frosinone
+  — 27 pt\n▶ 7. Juventus — 24 pt — 15 PG — DR +7\n  8. Bologna 
+ — 22 pt\n  9. Atalanta — 22 pt\nClassifica aggiornata: 15/12/2026 13:3
+ 3\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261215T123349Z
 LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
@@ -777,18 +777,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Roma - Juventus
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
-DTSTAMP:20261214T014803Z
+DTSTAMP:20261215T123349Z
 UID:d1615e69f9aa02967f319649@juventus-calendar
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 19/
  12/2026 20:45\nTurno: Regular Season · Giornata 16\nStadio: Stadio Olimpi
  co\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClassifica S
- erie A provvisoria — giornata in corso:\n  5. Como — 32 pt\n  6. Frosi
- none — 27 pt\n▶ 7. Juventus — 24 pt — 14 PG — DR +8\n  8. Bologn
- a — 22 pt\n  9. Napoli — 20 pt\nClassifica aggiornata: 13/12/2026 22:3
- 8\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261214T014803Z
+ erie A aggiornata — giornata completata:\n  5. Como — 32 pt\n  6. Fros
+ inone — 27 pt\n▶ 7. Juventus — 24 pt — 15 PG — DR +7\n  8. Bolog
+ na — 22 pt\n  9. Atalanta — 22 pt\nClassifica aggiornata: 15/12/2026 1
+ 3:33\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261215T123349Z
 LOCATION:Stadio Olimpico
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
