@@ -863,16 +863,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Juventus - Genoa
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-DTSTAMP:20260901T065916Z
+DTSTART;TZID=Europe/Rome:20270117T204500
+DTEND;TZID=Europe/Rome:20270117T224500
+DTSTAMP:20261216T073942Z
 UID:ad0233d3b5e1ab73f6d06568@juventus-calendar
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:Serie A,Juventus
-DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario: da confermare\n
- Turno: Regular Season · Giornata 20\nStadio: Allianz Stadium\nDove vederl
- a in Italia: DAZN
-LAST-MODIFIED:20260901T065916Z
+DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 17/01/20
+ 27 20:45\nTurno: Regular Season · Giornata 20\nStadio: Allianz Stadium\nD
+ ove vederla in Italia: DAZN\nFonte orario: Lega Serie A
+LAST-MODIFIED:20261216T073942Z
 LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
@@ -907,16 +907,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Juventus - Cagliari
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-DTSTAMP:20260901T065916Z
+DTSTART;TZID=Europe/Rome:20270124T204500
+DTEND;TZID=Europe/Rome:20270124T224500
+DTSTAMP:20261216T073942Z
 UID:b9e0d2b57350f80db3e45c11@juventus-calendar
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:Serie A,Juventus
-DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario: da confermare\n
- Turno: Regular Season · Giornata 21\nStadio: Allianz Stadium\nDove vederl
- a in Italia: DAZN
-LAST-MODIFIED:20260901T065916Z
+DESCRIPTION:Competizione: Serie A\nJuventus: Casa\nOrario (Roma): 24/01/20
+ 27 20:45\nTurno: Regular Season · Giornata 21\nStadio: Allianz Stadium\nD
+ ove vederla in Italia: DAZN\nFonte orario: Lega Serie A
+LAST-MODIFIED:20261216T073942Z
 LOCATION:Allianz Stadium
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
