@@ -2399,57 +2399,11 @@
       "competition": "Serie A",
       "home_away": "Casa",
       "home_team": "Juventus",
-      "last_modified": "2026-12-18T20:26:54Z",
+      "last_modified": "2026-12-18T23:50:32Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 15",
-      "sequence": 18,
-      "serie_a_standing": {
-        "context": [
-          {
-            "played": 15,
-            "points": 32,
-            "position": 5,
-            "team": "Como"
-          },
-          {
-            "played": 16,
-            "points": 27,
-            "position": 6,
-            "team": "Frosinone"
-          },
-          {
-            "played": 15,
-            "points": 24,
-            "position": 7,
-            "team": "Juventus"
-          },
-          {
-            "played": 15,
-            "points": 22,
-            "position": 8,
-            "team": "Bologna"
-          },
-          {
-            "played": 15,
-            "points": 22,
-            "position": 9,
-            "team": "Atalanta"
-          }
-        ],
-        "draws": 3,
-        "goal_difference": 7,
-        "losses": 5,
-        "pending_recoveries": [],
-        "played": 15,
-        "points": 24,
-        "position": 7,
-        "provisional": true,
-        "source": "Lega Serie A",
-        "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-18T20:26:54Z",
-        "wins": 7
-      },
+      "sequence": 19,
       "source": "Juventus",
       "source_id": "82ek4pdfb6mxagpfaboj3kbh0",
       "source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
@@ -2539,11 +2493,57 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Bologna",
-      "last_modified": "2026-11-30T08:05:03Z",
+      "last_modified": "2026-12-18T23:50:32Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 17",
-      "sequence": 10,
+      "sequence": 11,
+      "serie_a_standing": {
+        "context": [
+          {
+            "played": 15,
+            "points": 32,
+            "position": 5,
+            "team": "Como"
+          },
+          {
+            "played": 16,
+            "points": 27,
+            "position": 6,
+            "team": "Frosinone"
+          },
+          {
+            "played": 15,
+            "points": 24,
+            "position": 7,
+            "team": "Juventus"
+          },
+          {
+            "played": 15,
+            "points": 22,
+            "position": 8,
+            "team": "Bologna"
+          },
+          {
+            "played": 15,
+            "points": 22,
+            "position": 9,
+            "team": "Atalanta"
+          }
+        ],
+        "draws": 3,
+        "goal_difference": 7,
+        "losses": 5,
+        "pending_recoveries": [],
+        "played": 15,
+        "points": 24,
+        "position": 7,
+        "provisional": true,
+        "source": "Lega Serie A",
+        "source_url": "https://www.legaseriea.it/serie-a/classifica",
+        "updated_at": "2026-12-18T20:26:54Z",
+        "wins": 7
+      },
       "source": "Juventus",
       "source_id": "87ca1dglbojbhthpswylh94wk",
       "source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
@@ -3119,7 +3119,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-18T20:26:54Z",
+  "last_changed": "2026-12-18T23:50:32Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
