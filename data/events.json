@@ -2423,16 +2423,16 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Roma",
-      "last_modified": "2026-12-18T20:26:54Z",
+      "last_modified": "2026-12-19T17:05:50Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 16",
-      "sequence": 13,
+      "sequence": 14,
       "serie_a_standing": {
         "context": [
           {
-            "played": 15,
-            "points": 32,
+            "played": 16,
+            "points": 33,
             "position": 5,
             "team": "Como"
           },
@@ -2471,7 +2471,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-18T20:26:54Z",
+        "updated_at": "2026-12-19T17:05:50Z",
         "wins": 7
       },
       "source": "Juventus",
@@ -2493,16 +2493,16 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Bologna",
-      "last_modified": "2026-12-18T23:50:32Z",
+      "last_modified": "2026-12-19T17:05:50Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 17",
-      "sequence": 11,
+      "sequence": 12,
       "serie_a_standing": {
         "context": [
           {
-            "played": 15,
-            "points": 32,
+            "played": 16,
+            "points": 33,
             "position": 5,
             "team": "Como"
           },
@@ -2541,7 +2541,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-18T20:26:54Z",
+        "updated_at": "2026-12-19T17:05:50Z",
         "wins": 7
       },
       "source": "Juventus",
@@ -3119,13 +3119,13 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-18T23:50:32Z",
+  "last_changed": "2026-12-19T17:05:50Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
       {
-        "played": 15,
-        "points": 32,
+        "played": 16,
+        "points": 33,
         "position": 5,
         "team": "Como"
       },
@@ -3164,7 +3164,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-18T20:26:54Z",
+    "updated_at": "2026-12-19T17:05:50Z",
     "wins": 7
   },
   "source_errors": [
