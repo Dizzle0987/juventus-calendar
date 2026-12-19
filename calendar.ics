@@ -773,18 +773,14 @@ BEGIN:VEVENT
 SUMMARY:⚽ Roma - Juventus
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
-DTSTAMP:20261219T211855Z
+DTSTAMP:20261219T223531Z
 UID:d1615e69f9aa02967f319649@juventus-calendar
-SEQUENCE:15
+SEQUENCE:16
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 19/
  12/2026 20:45\nTurno: Regular Season · Giornata 16\nStadio: Stadio Olimpi
- co\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClassifica S
- erie A provvisoria — giornata in corso:\n  4. Roma — 33 pt\n  5. Como 
- — 33 pt\n▶ 6. Juventus — 27 pt — 16 PG — DR +9\n  7. Frosinone 
- — 27 pt\n  8. Bologna — 22 pt\nClassifica aggiornata: 19/12/2026 22:18
- \nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261219T211855Z
+ co\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A
+LAST-MODIFIED:20261219T223531Z
 LOCATION:Stadio Olimpico
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
@@ -795,21 +791,46 @@ TRIGGER:-PT2H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⚽ AS Roma - Juventus
+DTSTART;TZID=Europe/Rome:20261219T204500
+DTEND;TZID=Europe/Rome:20261219T224500
+DTSTAMP:20261219T223531Z
+UID:470c0c6c8f47909926d17064@juventus-calendar
+SEQUENCE:0
+CATEGORIES:Italian Serie A,Juventus
+DESCRIPTION:Competizione: Italian Serie A\nJuventus: Trasferta\nOrario (Ro
+ ma): 19/12/2026 20:45\nStadio: Olimpico\nLocalità: Roma\nDove vederla in 
+ Italia: DAZN\nFonte orario: ESPN\nClassifica Serie A provvisoria — giorn
+ ata in corso:\n  4. Roma — 33 pt\n  5. Como — 33 pt\n▶ 6. Juventus 
+ — 27 pt — 16 PG — DR +10\n  7. Frosinone — 27 pt\n  8. Bologna —
+  22 pt\nClassifica aggiornata: 19/12/2026 23:35\nFonte classifica: Lega Se
+ rie A
+LAST-MODIFIED:20261219T223531Z
+LOCATION:Olimpico\, Roma
+TRANSP:OPAQUE
+URL:https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 150 minuti: AS Roma - Juventus
+TRIGGER:-PT2H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Bologna - Juventus
 DTSTART;TZID=Europe/Rome:20270103T204500
 DTEND;TZID=Europe/Rome:20270103T224500
-DTSTAMP:20261219T211855Z
+DTSTAMP:20261219T223531Z
 UID:2964446684cb24ad99ed7e59@juventus-calendar
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 03/
  01/2027 20:45\nTurno: Regular Season · Giornata 17\nStadio: Stadio Renato
   Dall'Ara\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClass
  ifica Serie A provvisoria — giornata in corso:\n  4. Roma — 33 pt\n  5
- . Como — 33 pt\n▶ 6. Juventus — 27 pt — 16 PG — DR +9\n  7. Fros
- inone — 27 pt\n  8. Bologna — 22 pt\nClassifica aggiornata: 19/12/2026
-  22:18\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261219T211855Z
+ . Como — 33 pt\n▶ 6. Juventus — 27 pt — 16 PG — DR +10\n  7. Fro
+ sinone — 27 pt\n  8. Bologna — 22 pt\nClassifica aggiornata: 19/12/202
+ 6 23:35\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261219T223531Z
 LOCATION:Stadio Renato Dall'Ara
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/

@@ -1,5 +1,5 @@
 {
-  "event_count": 60,
+  "event_count": 61,
   "events": [
     {
       "all_day": false,
@@ -2423,62 +2423,16 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Roma",
-      "last_modified": "2026-12-19T21:18:55Z",
+      "last_modified": "2026-12-19T22:35:31Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 16",
-      "sequence": 15,
-      "serie_a_standing": {
-        "context": [
-          {
-            "played": 16,
-            "points": 33,
-            "position": 4,
-            "team": "Roma"
-          },
-          {
-            "played": 16,
-            "points": 33,
-            "position": 5,
-            "team": "Como"
-          },
-          {
-            "played": 16,
-            "points": 27,
-            "position": 6,
-            "team": "Juventus"
-          },
-          {
-            "played": 16,
-            "points": 27,
-            "position": 7,
-            "team": "Frosinone"
-          },
-          {
-            "played": 15,
-            "points": 22,
-            "position": 8,
-            "team": "Bologna"
-          }
-        ],
-        "draws": 3,
-        "goal_difference": 9,
-        "losses": 5,
-        "pending_recoveries": [],
-        "played": 16,
-        "points": 27,
-        "position": 6,
-        "provisional": true,
-        "source": "Lega Serie A",
-        "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-19T21:18:55Z",
-        "wins": 8
-      },
+      "sequence": 16,
       "source": "Juventus",
       "source_id": "864160vunichayrmx8zdj8v10",
       "source_url": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/",
       "start": "2026-12-19T20:45:00+01:00",
-      "status": "scheduled",
+      "status": "finished",
       "time_source": "Lega Serie A",
       "time_source_url": "https://www.legaseriea.it/team/juventus/schedule",
       "title": "Roma - Juventus",
@@ -2490,14 +2444,14 @@
       "away_team": "Juventus",
       "broadcast_it": "DAZN",
       "broadcast_source_url": "https://www.dazn.com/it-IT/help/articles/19177098524573-modello-di-organizzazione-gestione-e-controllo-modello-231",
-      "competition": "Serie A",
+      "competition": "Italian Serie A",
       "home_away": "Trasferta",
-      "home_team": "Bologna",
-      "last_modified": "2026-12-19T21:18:55Z",
-      "location": "Italy",
+      "home_team": "AS Roma",
+      "last_modified": "2026-12-19T22:35:31Z",
+      "location": "Roma",
       "neutral": false,
-      "round": "Regular Season · Giornata 17",
-      "sequence": 13,
+      "round": "",
+      "sequence": 0,
       "serie_a_standing": {
         "context": [
           {
@@ -2532,7 +2486,7 @@
           }
         ],
         "draws": 3,
-        "goal_difference": 9,
+        "goal_difference": 10,
         "losses": 5,
         "pending_recoveries": [],
         "played": 16,
@@ -2541,7 +2495,77 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-19T21:18:55Z",
+        "updated_at": "2026-12-19T22:35:31Z",
+        "wins": 8
+      },
+      "source": "ESPN",
+      "source_id": "401874813",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma",
+      "start": "2026-12-19T20:45:00+01:00",
+      "status": "scheduled",
+      "time_source": "ESPN",
+      "time_source_url": "https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma",
+      "title": "AS Roma - Juventus",
+      "uid": "470c0c6c8f47909926d17064@juventus-calendar",
+      "venue": "Olimpico"
+    },
+    {
+      "all_day": false,
+      "away_team": "Juventus",
+      "broadcast_it": "DAZN",
+      "broadcast_source_url": "https://www.dazn.com/it-IT/help/articles/19177098524573-modello-di-organizzazione-gestione-e-controllo-modello-231",
+      "competition": "Serie A",
+      "home_away": "Trasferta",
+      "home_team": "Bologna",
+      "last_modified": "2026-12-19T22:35:31Z",
+      "location": "Italy",
+      "neutral": false,
+      "round": "Regular Season · Giornata 17",
+      "sequence": 14,
+      "serie_a_standing": {
+        "context": [
+          {
+            "played": 16,
+            "points": 33,
+            "position": 4,
+            "team": "Roma"
+          },
+          {
+            "played": 16,
+            "points": 33,
+            "position": 5,
+            "team": "Como"
+          },
+          {
+            "played": 16,
+            "points": 27,
+            "position": 6,
+            "team": "Juventus"
+          },
+          {
+            "played": 16,
+            "points": 27,
+            "position": 7,
+            "team": "Frosinone"
+          },
+          {
+            "played": 15,
+            "points": 22,
+            "position": 8,
+            "team": "Bologna"
+          }
+        ],
+        "draws": 3,
+        "goal_difference": 10,
+        "losses": 5,
+        "pending_recoveries": [],
+        "played": 16,
+        "points": 27,
+        "position": 6,
+        "provisional": true,
+        "source": "Lega Serie A",
+        "source_url": "https://www.legaseriea.it/serie-a/classifica",
+        "updated_at": "2026-12-19T22:35:31Z",
         "wins": 8
       },
       "source": "Juventus",
@@ -3119,7 +3143,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-19T21:18:55Z",
+  "last_changed": "2026-12-19T22:35:31Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -3155,7 +3179,7 @@
       }
     ],
     "draws": 3,
-    "goal_difference": 9,
+    "goal_difference": 10,
     "losses": 5,
     "pending_recoveries": [],
     "played": 16,
@@ -3164,7 +3188,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-19T21:18:55Z",
+    "updated_at": "2026-12-19T22:35:31Z",
     "wins": 8
   },
   "source_errors": [
