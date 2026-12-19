@@ -773,18 +773,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Roma - Juventus
 DTSTART;TZID=Europe/Rome:20261219T204500
 DTEND;TZID=Europe/Rome:20261219T224500
-DTSTAMP:20261219T170550Z
+DTSTAMP:20261219T211855Z
 UID:d1615e69f9aa02967f319649@juventus-calendar
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 19/
  12/2026 20:45\nTurno: Regular Season · Giornata 16\nStadio: Stadio Olimpi
  co\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClassifica S
- erie A provvisoria — giornata in corso:\n  5. Como — 33 pt\n  6. Frosi
- none — 27 pt\n▶ 7. Juventus — 24 pt — 15 PG — DR +7\n  8. Bologn
- a — 22 pt\n  9. Atalanta — 22 pt\nClassifica aggiornata: 19/12/2026 18
- :05\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261219T170550Z
+ erie A provvisoria — giornata in corso:\n  4. Roma — 33 pt\n  5. Como 
+ — 33 pt\n▶ 6. Juventus — 27 pt — 16 PG — DR +9\n  7. Frosinone 
+ — 27 pt\n  8. Bologna — 22 pt\nClassifica aggiornata: 19/12/2026 22:18
+ \nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261219T211855Z
 LOCATION:Stadio Olimpico
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
@@ -798,18 +798,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Bologna - Juventus
 DTSTART;TZID=Europe/Rome:20270103T204500
 DTEND;TZID=Europe/Rome:20270103T224500
-DTSTAMP:20261219T170550Z
+DTSTAMP:20261219T211855Z
 UID:2964446684cb24ad99ed7e59@juventus-calendar
-SEQUENCE:12
+SEQUENCE:13
 CATEGORIES:Serie A,Juventus
 DESCRIPTION:Competizione: Serie A\nJuventus: Trasferta\nOrario (Roma): 03/
  01/2027 20:45\nTurno: Regular Season · Giornata 17\nStadio: Stadio Renato
   Dall'Ara\nDove vederla in Italia: DAZN\nFonte orario: Lega Serie A\nClass
- ifica Serie A provvisoria — giornata in corso:\n  5. Como — 33 pt\n  6
- . Frosinone — 27 pt\n▶ 7. Juventus — 24 pt — 15 PG — DR +7\n  8.
-  Bologna — 22 pt\n  9. Atalanta — 22 pt\nClassifica aggiornata: 19/12/
- 2026 18:05\nFonte classifica: Lega Serie A
-LAST-MODIFIED:20261219T170550Z
+ ifica Serie A provvisoria — giornata in corso:\n  4. Roma — 33 pt\n  5
+ . Como — 33 pt\n▶ 6. Juventus — 27 pt — 16 PG — DR +9\n  7. Fros
+ inone — 27 pt\n  8. Bologna — 22 pt\nClassifica aggiornata: 19/12/2026
+  22:18\nFonte classifica: Lega Serie A
+LAST-MODIFIED:20261219T211855Z
 LOCATION:Stadio Renato Dall'Ara
 TRANSP:OPAQUE
 URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
