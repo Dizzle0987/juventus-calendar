@@ -2447,11 +2447,11 @@
       "competition": "Italian Serie A",
       "home_away": "Trasferta",
       "home_team": "AS Roma",
-      "last_modified": "2026-12-19T22:35:31Z",
+      "last_modified": "2026-12-20T12:17:57Z",
       "location": "Roma",
       "neutral": false,
       "round": "",
-      "sequence": 0,
+      "sequence": 1,
       "serie_a_standing": {
         "context": [
           {
@@ -2482,7 +2482,7 @@
             "played": 15,
             "points": 22,
             "position": 8,
-            "team": "Bologna"
+            "team": "Atalanta"
           }
         ],
         "draws": 3,
@@ -2495,7 +2495,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-19T22:35:31Z",
+        "updated_at": "2026-12-20T12:17:57Z",
         "wins": 8
       },
       "source": "ESPN",
@@ -2517,11 +2517,11 @@
       "competition": "Serie A",
       "home_away": "Trasferta",
       "home_team": "Bologna",
-      "last_modified": "2026-12-19T22:35:31Z",
+      "last_modified": "2026-12-20T12:17:57Z",
       "location": "Italy",
       "neutral": false,
       "round": "Regular Season · Giornata 17",
-      "sequence": 14,
+      "sequence": 15,
       "serie_a_standing": {
         "context": [
           {
@@ -2552,7 +2552,7 @@
             "played": 15,
             "points": 22,
             "position": 8,
-            "team": "Bologna"
+            "team": "Atalanta"
           }
         ],
         "draws": 3,
@@ -2565,7 +2565,7 @@
         "provisional": true,
         "source": "Lega Serie A",
         "source_url": "https://www.legaseriea.it/serie-a/classifica",
-        "updated_at": "2026-12-19T22:35:31Z",
+        "updated_at": "2026-12-20T12:17:57Z",
         "wins": 8
       },
       "source": "Juventus",
@@ -3143,7 +3143,7 @@
       "venue": "Allianz Stadium"
     }
   ],
-  "last_changed": "2026-12-19T22:35:31Z",
+  "last_changed": "2026-12-20T12:17:57Z",
   "schema_version": 1,
   "serie_a_standing": {
     "context": [
@@ -3175,7 +3175,7 @@
         "played": 15,
         "points": 22,
         "position": 8,
-        "team": "Bologna"
+        "team": "Atalanta"
       }
     ],
     "draws": 3,
@@ -3188,7 +3188,7 @@
     "provisional": true,
     "source": "Lega Serie A",
     "source_url": "https://www.legaseriea.it/serie-a/classifica",
-    "updated_at": "2026-12-19T22:35:31Z",
+    "updated_at": "2026-12-20T12:17:57Z",
     "wins": 8
   },
   "source_errors": [
